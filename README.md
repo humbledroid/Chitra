@@ -85,4 +85,8 @@ MediaStore's thumbnail when it has one; otherwise mpv decodes a frame itself (of
 3. Some MKVs have no duration in MediaStore (shows 0:00). Fill it from mpv during the thumbnail pass and store it in Room.
 4. On-device AI subtitles (sherpa-onnx + Whisper/Moonshine): not started. The hook is marked in `PlayerSheet.kt`.
 5. Not yet built: lock mode, A-B loop, sleep timer, equaliser, sort/filter in folders, settings screen, network streams UI.
-6. **License:** libmpv (`dev.jdtech.mpv:libmpv`) is GPL-3.0, so Chitra must be distributed under a GPL-compatible license (or switch to an LGPL mpv build).
+
+## License
+
+Chitra is free software, licensed under the [GNU General Public License v3.0](LICENSE).
+It links libmpv and FFmpeg (via `dev.jdtech.mpv:libmpv`), which are GPL-3.0 in this build.
